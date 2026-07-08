@@ -1,0 +1,11 @@
+.challenges-parent{
+    width: 80%;
+
+}
+.challenge-boxes{
+    height: 250px;
+    width: 320px;
+    background:linear-gradient(var(--text3-c),var(--text2-c),var(--main-bg),#152238);
+    border-radius: 10px;
+    color:white;
+}

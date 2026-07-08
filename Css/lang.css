@@ -1,0 +1,46 @@
+.lang-img-parent{
+    text-align: left;
+}
+.lang-img{
+    width: 200px;
+    height: auto;
+}
+.page-parent{
+    height: 100%;
+}
+.sidebar{
+    width: 20%;
+    /* width: 300px; */
+    border:2px solid red;
+    height: auto;
+    padding:40px;
+}
+.content{
+    width: 80%;
+    border:2px solid blue;
+    height: 100vh;
+}
+.links{
+    color:white;
+    font-size: 1.5em;
+    margin:10px 0;
+}
+
+/* media query */
+@media (max-width:900px) {
+    .sidebar{
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+        height: 200px;
+        overflow-x: scroll;
+        padding-top: 5px;
+    }
+    .content{
+        width: 80%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+}

@@ -1,0 +1,86 @@
+:root{
+    --main-bg:#1f2641;
+    --text-c:#152238;
+    --text2-c:#192b41;
+    --text3-c:#23395d;
+    
+
+    --blue-c1:#6c63ff;
+    --blue-c2:#1aa7ec;
+
+    --green-c:#00bf8e;
+    --yellow-c:#f7c94b;
+
+    --red-c1:#f75842;
+    --red-c2:#e63b60;
+
+    --purple--c1:#b042ff;
+    --purple--c2:#9300ff;
+}
+.majors-icon{
+    position: relative;
+    right: -65px;
+    bottom: 30px;
+}
+.righshdow{
+    position: absolute;
+    top: 40px;
+    bottom: 90px;
+    right: 150px;
+    left: 265px;
+    z-index: -1;
+    border-radius: 50%;
+    box-shadow: -20px -20px 150px var(--blue-c2);
+
+}
+.leftshdow{
+    position: absolute;
+    top: 40px;
+    bottom: 140px;
+    right: 170px;
+    left: 253px;
+    border: 8px solid transparent;
+    border-radius: 50%;
+    box-shadow: -20px -20px 150px var(--purple--c2);
+}
+.smain-titles{
+    color: var(--blue-c2);
+    font-weight: 900;
+}
+.padding-right{
+    padding-right: 70px;
+    font-weight: 400;
+}
+@media(max-width:415px){
+    .majors-icon{
+        width: 200px;
+        right: 25px;
+        bottom: 50px;
+        /* left: 30px; */
+    }
+    .righshdow{
+        position: absolute;
+        top: -13px;
+        bottom: 90px;
+        right: 113px;
+        left: 62px;
+        z-index: -1;
+        border-radius: 50%;
+        box-shadow: -20px -20px 50px var(--blue-c2);
+        height: 150px;
+    }
+    .leftshdow{
+        position: absolute;
+        top: -28px;
+        bottom: 140px;
+        right: 90px;
+        left: 253px;
+        border: 8px solid transparent;
+        border-radius: 50%;
+        box-shadow: -20px -20px 50px var(--purple--c2);
+        height: 150px;
+    }
+    .padding-right{
+        padding-right: 0px;
+    }
+}

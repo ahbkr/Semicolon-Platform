@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Tajawal:wght@200;300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Blaka&family=Press+Start+2P&family=Tajawal:wght@200;300;400;700&display=swap" rel="stylesheet">
+ <!-- bootstrap files -->
+ <link rel="stylesheet" href="../bootstrap-5.3.0-dist (1)/bootstrap-5.3.0-dist/css/bootstrap.min.css">
+ <script src="../bootstrap-5.3.0-dist (1)/bootstrap-5.3.0-dist/js/bootstrap.min.js" defer></script>
+    <!-- font awesome -->
+    <link rel="stylesheet" href="fawesome/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Css files -->
+    <!-- <link rel="stylesheet" href="../Css/main.css"> -->
+    <link rel="stylesheet" href="../Css/login.css">
+
+
+    <!-- JS files -->
+    <script src="../JS/popper.min.js"></script>
+    <!-- <script src="../JS/main.js" defer></script> -->
+    <script src="../JS/login.js" defer></script>
+</head>
+<body>
+     <!-- log in page -->
+     <!-- login box -->
+<div id="log-in-page-container">
+
+    <div class="page-icons" >
+        <i class="fa-brands fa-bootstrap bootstrap-icon icons first-position-fcol rotate1" ></i>
+        <i class="fa-brands fa-css3-alt css-icon icons second-position-scol rotate2"></i>
+        <i class="fa-brands fa-html5 html-icon  icons therd-position-lcol rotate3"></i>
+        
+        <i class="fa-brands fa-square-js js-icon icons first-position-mcol rotate2"></i>
+        <i class="fa-sharp fa-solid fa-laptop-code labtop-icon icons last-position-mcol rotate1 "></i>
+        
+        <i class="fa-brands fa-php php-icon icons first-position-fcol rotate4"></i>
+        <i class="fa-brands fa-python python-icon icons second-position-scol rotate1"></i>
+        <i class="fa-solid fa-code code-icon icons therd-position-lcol rotate2 "></i>
+        
+        <i class="fa-brands fa-css3-alt css-icon icons first-position-mcol rotate1"></i>
+        <i class="fa-solid fa-code code-icon icons last-position-mcol rotate2"></i>
+        
+        <i class="fa-brands fa-html5 html-icon  icons first-position-fcol rotate2 "></i>
+        <i class="fa-brands fa-square-js js-icon icons second-position-scol rotate3 "></i>
+        <i class="fa-brands fa-bootstrap bootstrap-icon icons therd-position-lcol " ></i>
+        
+        <i class="fa-brands fa-php php-icon icons first-position-mcol rotate3 hidden-for-sm"></i>
+        <i class="fa-brands fa-python python-icon icons last-position-mcol rotate4 hidden-for-sm"></i>
+        
+        <i class="fa-solid fa-code code-icon icons  first-position-fcol rotate3 hidden-for-sm"></i>
+        <i class="fa-brands fa-css3-alt css-icon icons second-position-scol rotate1 hidden-for-sm"></i>
+        <i class="fa-sharp fa-solid fa-laptop-code labtop-icon icons therd-position-lcol rotate4 hidden-for-sm"></i>
+        
+        <i class="fa-brands fa-python python-icon  icons first-position-mcol rotate3 hidden-for-sm"></i>
+        <i class="fa-brands fa-html5 html-icon  icons last-position-mcol rotate1 hidden-for-sm"></i>
+        
+        
+        <i class="fa-brands fa-bootstrap bootstrap-icon icons first-position-fcol hidden-for-sm" ></i>
+        <i class="fa-brands fa-square-js js-icon icons second-position-scol rotate2 rotate4 hidden-for-sm"></i>
+        <i class="fa-brands fa-php php-icon icons therd-position-lcol rotate4 hidden-for-sm"></i>
+        
+        <i class="fa-brands fa-css3-alt css-icon icons first-position-mcol rotate4 hidden-for-sm"></i>
+        <i class="fa-brands fa-php php-icon icons last-position-mcol rotate4 hidden-for-sm"></i>
+      </div>
+      <div class="cover"></div>
+      <div class="login-container">
+      <div class="login-box">
+          <span id="closelogin"">       
+               <i class="fa-solid fa-circle-xmark" id="close-log-icon"></i>
+          </span>
+          <h2 class="main-login-title">سجّل دخولك</h2>
+
+         <form class="forms-container d-flex flex-column align-items-center justify-content-around">
+             <div class="forms-parent"> 
+            
+                 <!-- <label for="email" class="login-labels mb-2"> البريد الالكتروني</label>
+                 <br> -->
+                 <input type="email" placeholder="البريد الالكتروني" required name="new-email" id="email" class="login-forms">
+                 <i class="fa-solid fa-user login-forms-icons" id="userIcon"></i>
+             </div>
+             <div class="forms-parent">
+            
+                 <!-- <label for="password" class="login-labels mb-2">كلمة المرور</label>
+                 <br> -->
+                 <input type="password" placeholder="كلمة المرور" required name="new-password" id="password" class="login-forms ">
+                 <i class="fa-solid fa-eye-slash login-forms-icons" id="eyebtn"></i>
+                 <!-- <i class="fa-eye login-forms-icons" ></i> -->
+                 <!-- <i class=""></i> -->
+             </div>
+             
+             <!-- <button class="login-btn" >تسجيل الدخول</button> -->
+             <input type="submit" value="تسجيل الدخول" class="login-send-btn">
+            </form>
+          <div class="login-footer">
+              <a href="passwordrecovery.html" class="footerbtns">هل نسيت كلمه المرور؟</a>
+              <a href="newaccount.html" class="footerbtns">انشاء حساب جديد</a>
+          </div>
+      </div>
+  </div>
+</div>
+</body>
+</html>
